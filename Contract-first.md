@@ -9,5 +9,9 @@ Let's get it started with some required attributes and define a contract...
 
 ## Contract
 | Attribute    | Description  |
-|--------------|--------------|
-| houseNumber  |              | 
+| ------------ | ------------ |
+| houseNumber  |              |
+| streetName   |              |
+| postalCode   |              |
+| cityName     |              |
+
